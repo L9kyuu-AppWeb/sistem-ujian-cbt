@@ -1,0 +1,8 @@
+{
+  "name": "Sistem Ujian CBT",
+  "description": "Sistem Computer Based Test (CBT) modern untuk pengelolaan bank soal, pelaksanaan ujian, skoring real-time, dan leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

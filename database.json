@@ -1,0 +1,264 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "name": "Admin Sistem",
+      "email": "admin@cbt.com",
+      "role": "admin",
+      "identifier": "ADMIN-001"
+    },
+    {
+      "id": "usr-dosen",
+      "name": "Dr. Ir. Budi Santoso",
+      "email": "dosen@cbt.com",
+      "role": "lecturer",
+      "identifier": "NIP-19850412"
+    },
+    {
+      "id": "usr-student-1",
+      "name": "Latif Nugraha",
+      "email": "mail.latif09@gmail.com",
+      "role": "student",
+      "identifier": "NIM-240109012"
+    },
+    {
+      "id": "usr-student-2",
+      "name": "Ahmad Rifai",
+      "email": "ahmad@student.com",
+      "role": "student",
+      "identifier": "NIM-240109002"
+    },
+    {
+      "id": "usr-student-3",
+      "name": "Devina Wijaya",
+      "email": "devina@student.com",
+      "role": "student",
+      "identifier": "NIM-240109003"
+    }
+  ],
+  "passwords": {
+    "usr-admin": "admin123",
+    "usr-dosen": "dosen123",
+    "usr-student-1": "student123",
+    "usr-student-2": "student123",
+    "usr-student-3": "student123"
+  },
+  "subjects": [
+    {
+      "id": "sub-1",
+      "code": "IF-101",
+      "name": "Struktur Data"
+    },
+    {
+      "id": "sub-2",
+      "code": "IF-102",
+      "name": "Basis Data"
+    },
+    {
+      "id": "sub-3",
+      "code": "IF-103",
+      "name": "Pemrograman Web"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-sd-1",
+      "subject_id": "sub-1",
+      "question_text": "Struktur data non-linier yang merepresentasikan hubungan hierarki antar elemen disebut...",
+      "option_a": "Graph",
+      "option_b": "Tree (Pohon)",
+      "option_c": "Stack (Tumpukan)",
+      "option_d": "Queue (Antrean)",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-sd-2",
+      "subject_id": "sub-1",
+      "question_text": "Operasi penambahan elemen baru pada struktur data Stack dikenal dengan istilah...",
+      "option_a": "Push",
+      "option_b": "Pop",
+      "option_c": "Enqueue",
+      "option_d": "Dequeue",
+      "correct_option": "A"
+    },
+    {
+      "id": "q-sd-3",
+      "subject_id": "sub-1",
+      "question_text": "Prinsip dasar penyimpanan data pada struktur Queue/Antrean adalah...",
+      "option_a": "Last In First Out (LIFO)",
+      "option_b": "First In First Out (FIFO)",
+      "option_c": "Random Access Mode (RAM)",
+      "option_d": "Last In Last Out (LILO)",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-sd-4",
+      "subject_id": "sub-1",
+      "question_text": "Struktur data linier di mana operasi penambahan dan penghapusan elemen hanya dapat dilakukan pada satu ujung yang sama disebut...",
+      "option_a": "Queue",
+      "option_b": "Tree",
+      "option_c": "Stack",
+      "option_d": "Graph",
+      "correct_option": "C"
+    },
+    {
+      "id": "q-bd-1",
+      "subject_id": "sub-2",
+      "question_text": "Kategori bahasa SQL yang digunakan untuk mendefinisikan skema atau struktur database seperti CREATE, ALTER, dan DROP disebut...",
+      "option_a": "Data Manipulation Language (DML)",
+      "option_b": "Data Control Language (DCL)",
+      "option_c": "Data Definition Language (DDL)",
+      "option_d": "Transaction Control Language (TCL)",
+      "correct_option": "C"
+    },
+    {
+      "id": "q-bd-2",
+      "subject_id": "sub-2",
+      "question_text": "Primary key pengganti yang didefinisikan secara unik oleh sistem sebagai kunci internal baris tabel (seringkali berupa auto-increment integer) disebut...",
+      "option_a": "Foreign Key",
+      "option_b": "Composite Key",
+      "option_c": "Candidate Key",
+      "option_d": "Surrogate Key",
+      "correct_option": "D"
+    },
+    {
+      "id": "q-bd-3",
+      "subject_id": "sub-2",
+      "question_text": "Fungsi agregat SQL manakah yang digunakan untuk menampilkan jumlah total baris record yang memenuhi kriteria tertentu?",
+      "option_a": "COUNT",
+      "option_b": "SUM",
+      "option_c": "TOTAL",
+      "option_d": "MIN",
+      "correct_option": "A"
+    },
+    {
+      "id": "q-bd-4",
+      "subject_id": "sub-2",
+      "question_text": "Relasi antara entitas Mahasiswa dan entitas Mata Kuliah dalam sistem akademik umumnya memiliki kardinalitas...",
+      "option_a": "One-to-One",
+      "option_b": "One-to-Many",
+      "option_c": "Many-to-Many",
+      "option_d": "Many-to-One",
+      "correct_option": "C"
+    },
+    {
+      "id": "q-pw-1",
+      "subject_id": "sub-3",
+      "question_text": "Elemen HTML manakah yang digunakan untuk membuat baris (row) baru di dalam tabel?",
+      "option_a": "<td>",
+      "option_b": "<th>",
+      "option_c": "<tr>",
+      "option_d": "<tbody>",
+      "correct_option": "C"
+    },
+    {
+      "id": "q-pw-2",
+      "subject_id": "sub-3",
+      "question_text": "Dalam arsitektur frontend web, kepanjangan resmi dari CSS adalah...",
+      "option_a": "Computer Style Sheets",
+      "option_b": "Cascading Style Sheets",
+      "option_c": "Creative System Sheets",
+      "option_d": "Custom Styled Script",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-pw-3",
+      "subject_id": "sub-3",
+      "question_text": "Metode pemformatan HTTP request manakah yang paling direkomendasikan untuk mengirimkan berkas berkredensial tinggi atau formulir sensitif?",
+      "option_a": "GET",
+      "option_b": "POST",
+      "option_c": "PUT",
+      "option_d": "HEAD",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-2738jw4",
+      "subject_id": "sub-1",
+      "question_text": "Dalam struktur data, matriks jarang (sparse matrix) yang sering digunakan dalam aljabar linier dapat direpresentasikan secara efisien untuk menghemat memori. Representasi manakah yang paling umum digunakan untuk menyimpan matriks jarang dengan memisahkan tiga array yang menyimpan nilai non-nol, indeks baris, dan indeks kolom?",
+      "option_a": "Compressed Sparse Row (CSR)",
+      "option_b": "Adjacency List",
+      "option_c": "Doubly Linked List",
+      "option_d": "Binary Search Tree",
+      "correct_option": "A"
+    },
+    {
+      "id": "q-t3uonga",
+      "subject_id": "sub-1",
+      "question_text": "Berapakah kompleksitas waktu (time complexity) dari algoritma perkalian matriks standar untuk dua matriks berukuran N x N menggunakan representasi array dua dimensi?",
+      "option_a": "O(N)",
+      "option_b": "O(N log N)",
+      "option_c": "O(N^2)",
+      "option_d": "O(N^3)",
+      "correct_option": "D"
+    },
+    {
+      "id": "q-6c4qunj",
+      "subject_id": "sub-1",
+      "question_text": "Sebuah graf dengan V simpul dan E sisi direpresentasikan menggunakan matriks ketetanggaan (adjacency matrix) yang merupakan matriks persegi V x V. Jika graf tersebut sangat jarang (sparse), apa kelemahan utama dari representasi matriks ini dibandingkan dengan daftar ketetanggaan (adjacency list)?",
+      "option_a": "Waktu pencarian tetangga menjadi O(1).",
+      "option_b": "Penggunaan memori yang tidak efisien sebesar O(V^2) meskipun jumlah sisi sedikit.",
+      "option_c": "Operasi transpose matriks tidak dapat dilakukan.",
+      "option_d": "Kompleksitas penambahan simpul baru menjadi O(log V).",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-wu5l74m",
+      "subject_id": "sub-1",
+      "question_text": "Sebuah matriks berukuran M x N (M baris, N kolom) disimpan dalam memori komputer sebagai array satu dimensi menggunakan urutan baris-utama (row-major order) dengan indeks dimulai dari 0. Rumus manakah yang benar untuk mencari indeks satu dimensi dari elemen matriks pada baris i dan kolom j, yaitu A[i][j]?",
+      "option_a": "index = i * M + j",
+      "option_b": "index = i * N + j",
+      "option_c": "index = j * M + i",
+      "option_d": "index = (i + j) * N",
+      "correct_option": "B"
+    },
+    {
+      "id": "q-5o39ws2",
+      "subject_id": "sub-1",
+      "question_text": "Dalam struktur data linear seperti array, operasi hasil kali titik (dot product) antara dua vektor matematika U dan V berukuran N diimplementasikan dengan mengalikan elemen-elemen yang bersesuaian dan menjumlahkannya. Berapakah kompleksitas ruang (space complexity) tambahan terbaik yang dibutuhkan untuk algoritma ini jika dilakukan secara in-place?",
+      "option_a": "O(1)",
+      "option_b": "O(N)",
+      "option_c": "O(N^2)",
+      "option_d": "O(log N)",
+      "correct_option": "A"
+    }
+  ],
+  "exam_sessions": [],
+  "exam_results": [
+    {
+      "id": "result-seed-1",
+      "student_id": "usr-student-2",
+      "student_name": "Ahmad Rifai",
+      "nim": "NIM-240109002",
+      "subject_id": "sub-1",
+      "subject_name": "Struktur Data",
+      "score": 75,
+      "total_questions": 4,
+      "correct_answers": 3,
+      "timestamp": "2026-05-27T10:15:00.000Z"
+    },
+    {
+      "id": "result-seed-2",
+      "student_id": "usr-student-2",
+      "student_name": "Ahmad Rifai",
+      "nim": "NIM-240109002",
+      "subject_id": "sub-2",
+      "subject_name": "Basis Data",
+      "score": 100,
+      "total_questions": 4,
+      "correct_answers": 4,
+      "timestamp": "2026-05-27T11:30:00.000Z"
+    },
+    {
+      "id": "result-seed-3",
+      "student_id": "usr-student-3",
+      "student_name": "Devina Wijaya",
+      "nim": "NIM-240109003",
+      "subject_id": "sub-1",
+      "subject_name": "Struktur Data",
+      "score": 100,
+      "total_questions": 4,
+      "correct_answers": 4,
+      "timestamp": "2026-05-27T08:20:00.000Z"
+    }
+  ]
+}
